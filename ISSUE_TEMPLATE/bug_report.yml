@@ -1,0 +1,49 @@
+name: Bug report
+description: Something does not work as documented
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. Please read the contributing guide first.
+        Do not report security problems here. Follow the security policy instead.
+  - type: input
+    id: package-version
+    attributes:
+      label: Package and version
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Rust or PHP/Laravel version
+      description: Output of `rustc --version --verbose`, or your PHP and Laravel versions.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: A minimal code sample or a link to a small public repository is the fastest way to a fix.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error output or stack trace
+      render: text
+    validations:
+      required: false
